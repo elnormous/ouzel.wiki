@@ -1,1 +1,1 @@
-Welcome to the ouzel wiki!
+Welcome to the Ouzel wiki!
